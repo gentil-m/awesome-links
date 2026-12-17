@@ -568,6 +568,7 @@
 - [DebutPin](https://debutpin.com) — Free launch platform for indie makers to ship products, get voted, and collect permanent pins.
 - [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) — Free calculator for UK limited companies to estimate net proceeds, borrowing costs and possible repayment gaps for short-term property finance.
 - [WoodCutCalc](https://woodcutcalc.com) — Free browser-based cut list calculator for 4x8 plywood, MDF, and sheet goods with blade kerf, grain lock, and printable PDF part labels.
+- [Free Signature Generator](https://free-signature-generator.web-free.site/) — Draw or type a signature, download it as a transparent PNG, and place it on a PDF to sign it, all in the browser with no upload and no account.
 - [vivyTV](https://vivyv.com) — A small anime streaming site I built myself.
 - [Sternzeichenrechner Daten](https://sternzeichenrechner.de/daten) — Open CSV files on births per day in Germany 2014 to 2025, full moon dates, retrograde periods and the solar eclipse of 2 August 2027.
 
